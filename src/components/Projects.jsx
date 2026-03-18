@@ -18,7 +18,7 @@ const projects = [
     modelPath: "/models/AI.glb",
     lightColor: 0xFF6B6B,
     bgGradient: "linear-gradient(160deg, #0d0f16 0%, #1a0808 60%, #0d0000 100%)",
-    
+    github: "https://github.com/BharatDevX/RESQ_AI"
   },
   {
     num: "02",
@@ -32,6 +32,7 @@ const projects = [
     modelPath: "/models/phishing.glb",
     lightColor: 0x6C63FF,
     bgGradient: "linear-gradient(160deg, #0d0f16 0%, #08081a 60%, #000010 100%)",
+    github: "https://github.com/arjunjoshitoo/SIH_2025"
   },
   {
     num: "03",
