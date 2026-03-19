@@ -7,7 +7,7 @@ import { useState, useRef, useEffect, useCallback } from "react";
    3. Click "Create Access Key"
    4. Paste the key below
 ─────────────────────────────────────────── */
-const WEB3FORMS_KEY = "5d4a408f-506f-4776-8383-a5b6706f38f9";
+const WEB3FORMS_KEY = "e0385911-9a5a-4118-864c-b8ea44628c2b";
 
 const contactLinks = [
   { href: "mailto:lalwanibharat74@gmail.com", icon: "✉", label: "Email",    value: "lalwanibharat74@gmail.com",     target: "_self"   },
